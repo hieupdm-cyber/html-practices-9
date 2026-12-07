@@ -1,8 +1,61 @@
-<h1>Danh sách Đặc vụ M.I.A</h1>
-<h3>Khu vực: Châu Á</h3>
-<p>Mã: 007 | Tên: James Bond | Cấp bậc: Senior</p>
-<p>Mã: 099 | Tên: John Doe | Cấp bậc: Trainee</p>
-<h3>Khu vực: Châu Âu</h3>
-<p>Mã: 006 | Tên: Alec Trevelyan | Cấp bậc: Senior</p>
-<p>Mã: 102 | Tên: Silva | Cấp bậc: Rogue</p>
-
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Danh sách Đặc vụ M.I.A</title>
+    <style>
+        table,
+        th,
+        td {
+            border: 1px solid black;
+            border-collapse: collapse;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <h1>Danh sách Đặc vụ M.I.A</h1>
+    <table> 
+        <thead>
+            <tr>
+                <th>Khu vực</th>
+                <th>Mã</th>
+                <th>Tên</th>
+                <th>Cấp bậc</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td rowspan="2"><strong>Khu vực: Châu Á</strong></td>
+                <td>007</td>
+                <td>James Bond</td>
+                <td>Senior</td>                 
+            </tr>
+            <tr>
+                <td>099</td>
+                <td>John Doe</td>
+                <td>Trainee</td>
+            </tr>
+            <tr>
+                <td rowspan="2"><strong>Khu vực: Châu Âu</strong></td>
+                <td>006</td>
+                <td>Alec Trevelyan</td>
+                <td>Senior</td>
+            </tr>
+            <tr>
+                <td>102</td>
+                <td>Silva</td>
+                <td>Rogue</td>
+            </tr>
+        </tbody>   
+        
+        <tfoot>
+            <tr>
+                <td colspan="4">Tổng số đặc vụ: 4</td>
+            </tr>
+        </tfoot>
+        
+    </table>
+</body>
+</html>
